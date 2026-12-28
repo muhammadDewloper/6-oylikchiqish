@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products CRUD</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Mahsulotlarni boshqarish</h1>
+
+        <form id="productForm">
+
+            <input type="url" id="image" placeholder="Mahsulot rasmi URL" required>
+
+            <input type="text" id="productName" placeholder="Mahsulot nomi" required>
+
+            <input type="text" id="category" placeholder="Kategoriya" required>
+
+            <input type="text" id="subTitle" placeholder="Brend nomi">
+
+            <input type="number" id="score" placeholder="Reyting" step="any" required>
+
+            <input type="text" id="newPrice" placeholder="Yangi narxi" required>
+
+            <input type="text" id="oldPrice" placeholder="Eski narxi">
+
+            <button type="submit" id="submitBtn">
+                Mahsulot yaratish
+            </button>
+
+            <button type="button" id="cancelBtn">
+                Bekor qilish
+            </button>
+
+        </form>
+
+        <h2>Mahsulotlar ro‘yxati</h2>
+
+        <p id="message"></p>
+
+        <div id="productList"></div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
